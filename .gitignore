@@ -1,0 +1,3 @@
+# find_acme_updates.pl のダウンロード先と出力
+/data/
+/acme_updates_*.csv

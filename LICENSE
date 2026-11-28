@@ -1,0 +1,125 @@
+ライセンス
+==========
+
+（English follows the Japanese text.）
+
+このリポジトリの内容は、種類ごとに次の条件で利用できます。
+
+
+1. 本文（docs/ 以下のテキスト）
+--------------------------------
+
+Copyright (c) 2021 まかまか般若波羅蜜（どんぞこ楽屋）
+
+本文は クリエイティブ・コモンズ 表示 4.0 国際 ライセンス（CC BY 4.0）で
+提供します。
+https://creativecommons.org/licenses/by/4.0/deed.ja
+
+もとの本の扉と奥付にある「本書テキスト部分は出典を明らかにする限り、自由に
+コピー、改変できます。」と同じ趣旨です。
+
+
+2. ツール（scripts/ 以下）
+--------------------------
+
+Copyright (c) まかまか般若波羅蜜（どんぞこ楽屋）
+
+scripts/ 以下のプログラムは、Perl 5 と同じ条件で利用できます。
+すなわち、次のどちらかを選んで利用できます。
+
+  - Artistic License 1.0
+    https://dev.perl.org/licenses/artistic.html
+  - GNU General Public License バージョン 1 またはそれ以降
+    https://www.gnu.org/licenses/old-licenses/gpl-1.0.html
+
+
+3. 画像（docs/media/ 以下）
+---------------------------
+
+次の画像を除き、docs/media/ 以下の画像は本文と同じく CC BY 4.0 で提供します。
+リポジトリのルートにある表紙の画像（cover.png）も、下の例外に含みます。
+
+次の画像は CC BY 4.0 の対象外です。
+
+  - cover.png（表紙）、docs/media/image2.png、docs/media/image13.png（イラスト）
+    著作権はイラストレーターのふれでぃさんにあります。このリポジトリへの
+    掲載について許可を得て載せています。無断で再利用することはできません。
+
+  - docs/media/image1.jpeg（Acme::Cake の出力）
+    docs/media/image6.png（Acme::Pony::Pink の出力）
+    各モジュールが出力した画像を、出力例として載せています。本書のライセンスの
+    対象外です。再利用するときは、各モジュールともとの画像の利用条件を
+    確かめてください。
+
+  - docs/media/image10.png（PHP ロゴ）
+    Colin Viebrock 作。CC BY-SA 4.0 で公開されています。
+    https://creativecommons.org/licenses/by-sa/4.0/
+    出典: https://www.php.net/download-logos.php
+
+
+------------------------------------------------------------------------
+
+License
+=======
+
+The contents of this repository are available under the following terms,
+depending on their kind.
+
+
+1. Text (the text under docs/)
+------------------------------
+
+Copyright (c) 2021 Makamaka Hannya Haramitsu (Donzoko Gakuya)
+
+The text is licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+This follows the notice in the title page and colophon of the original
+book: "The text of this book may be freely copied and modified, provided
+that the source is credited."
+
+
+2. Tools (under scripts/)
+-------------------------
+
+Copyright (c) Makamaka Hannya Haramitsu (Donzoko Gakuya)
+
+The programs under scripts/ are free software; you can redistribute them
+and/or modify them under the same terms as Perl 5 itself, that is, under
+either of the following, at your option:
+
+  - the Artistic License 1.0
+    https://dev.perl.org/licenses/artistic.html
+  - the GNU General Public License, version 1 or (at your option) any
+    later version
+    https://www.gnu.org/licenses/old-licenses/gpl-1.0.html
+
+
+3. Images (under docs/media/)
+-----------------------------
+
+Except for the images listed below, the images under docs/media/ are
+licensed under CC BY 4.0, the same as the text.
+The cover image at the root of the repository (cover.png) is also one of
+the exceptions below.
+
+The following images are NOT covered by CC BY 4.0:
+
+  - cover.png (cover), docs/media/image2.png, docs/media/image13.png
+    (illustrations)
+    Copyright belongs to the illustrator, Freddie (ふれでぃ). They are
+    included in this repository with permission. They may not be reused
+    without permission.
+
+  - docs/media/image1.jpeg (output of Acme::Cake)
+    docs/media/image6.png (output of Acme::Pony::Pink)
+    These are images produced by the respective modules, included as
+    examples of their output. They are not covered by the license of this
+    book. If you reuse them, check the terms of each module and of the
+    original images.
+
+  - docs/media/image10.png (PHP logo)
+    By Colin Viebrock, licensed under CC BY-SA 4.0.
+    https://creativecommons.org/licenses/by-sa/4.0/
+    Source: https://www.php.net/download-logos.php
